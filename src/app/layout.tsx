@@ -10,12 +10,12 @@ const tajawal = Tajawal({
 });
 
 export const metadata: Metadata = {
-  title: "معشبة الراشيدية | Ma3chabat Rachidiya",
-  description: "متجر أعشاب طبيعية مغربية أصيلة - صحة، توازن، وطبيعة.",
+  title: "مركز الدكتور الحاج العروسي | Dr. Haj Laroussi Center",
+  description: "مركز متخصص في الأعشاب الطبيعية المغربية الأصيلة - صحة، توازن، وطبيعة.",
   icons: {
-    icon: '/rachidiya logo.png',
-    shortcut: '/rachidiya logo.png',
-    apple: '/rachidiya logo.png',
+    icon: '/dr-aroussi logo.png',
+    shortcut: '/dr-aroussi logo.png',
+    apple: '/dr-aroussi logo.png',
   },
 };
 

@@ -19,8 +19,8 @@ export default function Home() {
       <section className="relative h-[85vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-stone-900">
           <Image
-            src="/ma3chaba.jpeg"
-            alt="Ma3chaba Background"
+            src="/dr-aroussi cover.png"
+            alt="Dr. Haj Laroussi Center Main Cover"
             fill
             className="object-cover opacity-60"
             priority
@@ -34,7 +34,7 @@ export default function Home() {
             <span className="text-primary-light">من قلب الطبيعة المغربية</span>
           </h1>
           <p className="text-xl md:text-2xl text-stone-200 leading-relaxed font-light">
-            في معشبة الراشيدية، نجمع بين حكمة الأجداد وجودة الطبيعة لنقدم لكم منتجات تمنحكم التوازن والصحة المستدامة.
+            في مركز الدكتور الحاج العروسي، نجمع بين حكمة الأجداد وجودة الطبيعة لنقدم لكم منتجات تمنحكم التوازن والصحة المستدامة.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8">
             <Link href="/shop">
@@ -54,7 +54,7 @@ export default function Home() {
       {/* Values Section */}
       <Section className="bg-white relative">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6">لماذا تختار معشبة الراشيدية؟</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6">لماذا تختار مركز الدكتور الحاج العروسي؟</h2>
           <div className="w-24 h-1 bg-accent mx-auto rounded-full" />
         </div>
 

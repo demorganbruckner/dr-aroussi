@@ -58,7 +58,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                         </div>
 
                         <div className="sticky bottom-4 md:static z-20 pt-4">
-                            <a href={`https://wa.me/212600000000?text=أريد طلب ${product.name} - السعر ${product.price} درهم`} target="_blank">
+                            <a href={`https://wa.me/212675399223?text=أريد طلب ${product.name} - السعر ${product.price} درهم`} target="_blank">
                                 <Button size="lg" className="w-full text-lg shadow-xl shadow-primary/20 hover:shadow-primary/40 h-16 gap-3 animate-pulse-slow">
                                     <Phone className="w-6 h-6 ml-2" />
                                     <span>اشترِ عبر واتساب</span>

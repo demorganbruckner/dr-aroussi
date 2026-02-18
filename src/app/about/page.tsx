@@ -15,7 +15,7 @@ export default function About() {
                     <h1 className="text-4xl md:text-5xl font-bold">من نحن</h1>
                     <p className="text-white/80 text-lg max-w-2xl mx-auto">قصة شغف بالطبيعة وعراقة التداوي بالأعشاب من قلب الراشيدية</p>
                 </div>
-                <div className="absolute inset-0 bg-[url('/ma3chaba.jpeg')] opacity-20 bg-cover bg-center mix-blend-overlay" />
+                <div className="absolute inset-0 bg-[url('/dr-aroussi cover.png')] opacity-20 bg-cover bg-center mix-blend-overlay" />
             </div>
 
             <Section className="py-16">
@@ -23,7 +23,7 @@ export default function About() {
                     <div className="space-y-6 text-lg text-stone-700 leading-relaxed">
                         <h2 className="text-3xl font-bold text-primary mb-4">أصل الحكاية</h2>
                         <p>
-                            تأسست "معشبة الراشيدية" من إيمان عميق بقوة الطبيعة والكنوز التي تخفيها صحراء المغرب. نحن لسنا مجرد متجر، بل نحن ورثة لتقاليد أجدادنا في التداوي بالأعشاب الطبيعية.
+                            تأسس "مركز الدكتور الحاج العروسي" من إيمان عميق بقوة الطبيعة والكنوز التي تخفيها صحراء المغرب. نحن لسنا مجرد مركز، بل نحن ورثة لتقاليد أجدادنا في التداوي بالأعشاب الطبيعية.
                         </p>
                         <p>
                             من قلب مدينة الراشيدية، بوابة الصحراء، نجمع لكم أجود الأعشاب والنباتات الطبية، ونحضر خلطات طبيعية 100% تجمع بين العلم والتجربة المتوارثة.
@@ -34,8 +34,8 @@ export default function About() {
                     </div>
                     <div className="relative h-[400px] rounded-3xl overflow-hidden shadow-xl rotate-2 hover:rotate-0 transition-transform duration-500">
                         <Image
-                            src="/ma3chaba.jpeg"
-                            alt="متجر معشبة الراشيدية"
+                            src="/dr-aroussi cover.png"
+                            alt="مركز الدكتور الحاج العروسي"
                             fill
                             className="object-cover"
                         />

@@ -13,7 +13,7 @@ export default function Contact() {
                     <h1 className="text-4xl md:text-5xl font-bold">تواصل معنا</h1>
                     <p className="text-white/80 text-lg">نحن هنا للإجابة على جميع استفساراتكم</p>
                 </div>
-                <div className="absolute inset-0 bg-[url('/ma3chaba.jpeg')] opacity-20 bg-cover bg-center mix-blend-overlay" />
+                <div className="absolute inset-0 bg-[url('/dr-aroussi cover.png')] opacity-20 bg-cover bg-center mix-blend-overlay" />
             </div>
 
             <Section>
@@ -28,7 +28,7 @@ export default function Contact() {
                                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary"><Phone className="w-6 h-6" /></div>
                                 <div>
                                     <p className="font-bold text-stone-800">الهاتف / واتساب</p>
-                                    <p dir="ltr" className="text-right text-stone-600 font-medium">+212 600 000 000</p>
+                                    <p dir="ltr" className="text-right text-stone-600 font-medium">0675-399223</p>
                                 </div>
                             </div>
 
@@ -36,7 +36,7 @@ export default function Contact() {
                                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary"><Mail className="w-6 h-6" /></div>
                                 <div>
                                     <p className="font-bold text-stone-800">البريد الإلكتروني</p>
-                                    <p className="text-stone-600">contact@ma3chabat.com</p>
+                                    <p className="text-stone-600">contact@dr-aroussi.com</p>
                                 </div>
                             </div>
 
@@ -44,7 +44,7 @@ export default function Contact() {
                                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary"><MapPin className="w-6 h-6" /></div>
                                 <div>
                                     <p className="font-bold text-stone-800">العنوان</p>
-                                    <p className="text-stone-600">أكادير، المغرب</p>
+                                    <p className="text-stone-600">الجهادية، أكادير، المغرب</p>
                                 </div>
                             </div>
                         </div>
@@ -62,13 +62,28 @@ export default function Contact() {
                         <h3 className="text-xl font-bold text-stone-800">تحدث معنا مباشرة</h3>
                         <p className="text-stone-500">فريقنا جاهز للإجابة على أسئلتكم وتقديم النصائح</p>
 
-                        <a href="https://wa.me/212600000000" target="_blank" className="block">
+                        <a href="https://wa.me/212675399223" target="_blank" className="block">
                             <Button size="lg" className="w-full text-lg shadow-xl shadow-green-500/20 hover:shadow-green-500/40 h-14 gap-3">
                                 <Phone className="w-5 h-5 ml-2" />
                                 <span>تواصل عبر واتساب</span>
                             </Button>
                         </a>
                     </div>
+                </div>
+            </Section>
+
+            {/* Google Map Section */}
+            <Section className="py-0 pb-16">
+                <div className="w-full h-96 rounded-3xl overflow-hidden shadow-lg border border-stone-200">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13768.647567784384!2d-9.5518774!3d30.3704272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdb3c81724d5106b%3A0x66c87d4610111760!2sDcheira%20El%20Jihadia!5e0!3m2!1sen!2sma!4v1700000000000!5m2!1sen!2sma"
+                        width="100%"
+                        height="100%"
+                        style={{ border: 0 }}
+                        allowFullScreen={true}
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                    ></iframe>
                 </div>
             </Section>
             <Footer />

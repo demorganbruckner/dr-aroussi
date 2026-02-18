@@ -13,7 +13,7 @@ export default function Shop() {
                     <h1 className="text-4xl md:text-5xl font-bold">متجرنا</h1>
                     <p className="text-primary-100 text-lg">تصفح جميع منتجاتنا الطبيعية وطلباتك تصلك إلى باب منزلك</p>
                 </div>
-                <div className="absolute inset-0 bg-[url('/ma3chaba.jpeg')] opacity-10 bg-cover bg-center mix-blend-overlay" />
+                <div className="absolute inset-0 bg-[url('/dr-aroussi cover.png')] opacity-10 bg-cover bg-center mix-blend-overlay" />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary to-transparent opacity-80" />
             </div>
 

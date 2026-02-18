@@ -8,7 +8,7 @@ export function Footer() {
 
                 {/* Brand */}
                 <div className="space-y-4">
-                    <h3 className="text-2xl font-bold text-white">معشبة الراشيدية</h3>
+                    <h3 className="text-2xl font-bold text-white">مركز الدكتور الحاج العروسي</h3>
                     <p className="leading-relaxed text-stone-400">
                         نقدم لكم خلاصة الطبيعة المغربية في منتجات عشبية طبيعية 100%. نهتم بصحتكم وتوازنكم بأمانة ومصداقية.
                     </p>
@@ -30,15 +30,15 @@ export function Footer() {
                     <h4 className="text-lg font-bold text-white">معلومات الاتصال</h4>
                     <ul className="space-y-3">
                         <li className="flex items-center gap-3 justify-end">
-                            <span>+212 600 000 000</span>
+                            <span>+212 675-399223</span>
                             <Phone className="w-4 h-4 text-primary" />
                         </li>
                         <li className="flex items-center gap-3 justify-end">
-                            <span>contact@ma3chabat.com</span>
+                            <span>contact@dr-aroussi.com</span>
                             <Mail className="w-4 h-4 text-primary" />
                         </li>
                         <li className="flex items-center gap-3 justify-end">
-                            <span>أكادير، المغرب</span>
+                            <span>الجهادية، أكادير، المغرب</span>
                             <MapPin className="w-4 h-4 text-primary" />
                         </li>
                     </ul>
@@ -60,7 +60,7 @@ export function Footer() {
             </div>
 
             <div className="border-t border-stone-800 mt-16 pt-8 text-center text-stone-500">
-                <p>&copy; {new Date().getFullYear()} معشبة الراشيدية. جميع الحقوق محفوظة.</p>
+                <p>&copy; {new Date().getFullYear()} مركز الدكتور الحاج العروسي. جميع الحقوق محفوظة.</p>
             </div>
         </footer>
     );

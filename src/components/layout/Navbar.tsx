@@ -40,8 +40,8 @@ export function Navbar() {
                     {/* Logo */}
                     <Link href="/" className="relative h-12 w-32 md:h-14 md:w-40">
                         <Image
-                            src="/rachidiya logo.png"
-                            alt="Ma3chabat Rachidiya"
+                            src="/dr-aroussi logo.png"
+                            alt="Dr. Haj Laroussi Center Logo"
                             fill
                             className="object-contain object-right"
                             priority
@@ -70,7 +70,7 @@ export function Navbar() {
 
                     {/* CTA */}
                     <div className="hidden md:flex items-center gap-4">
-                        <Link href="https://wa.me/212600000000" target="_blank">
+                        <Link href="https://wa.me/212675399223" target="_blank">
                             <Button size="sm" className="gap-2">
                                 <Phone className="w-4 h-4" />
                                 <span>اطلب عبر واتساب</span>
@@ -127,7 +127,7 @@ export function Navbar() {
                             </nav>
 
                             <div className="mt-auto">
-                                <Link href="https://wa.me/212600000000" target="_blank" className="block">
+                                <Link href="https://wa.me/212675399223" target="_blank" className="block">
                                     <Button className="w-full gap-2">
                                         <Phone className="w-4 h-4" />
                                         <span>تواصل معنا</span>
